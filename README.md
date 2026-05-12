@@ -111,6 +111,10 @@ dotnet publish -r linux-arm64 -c Release --self-contained -o ../dist/linux-arm64
 
 The resulting `roslyn-cli` (or `roslyn-cli.exe` on Windows) can be copied to any machine without installing .NET.
 
+## Agent integration
+
+The [`skills/`](skills/) folder ships drop-in skill packs that teach AI coding agents (Claude Code, Cursor, Cline, Continue, etc.) when and how to invoke `roslyn-cli` for C# structural questions. See [skills/README.md](skills/README.md) for per-framework install paths.
+
 ## Usage
 
 All commands output JSON to stdout, making them easy to parse and integrate with other tools.
